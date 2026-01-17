@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Mishel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="./images/Logo_portfolioLEO.png" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/21c264db53.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-section">
+                <img src="./images/Logo_portfolioLEO.png" alt="Portfolio Logo" class="logo-img">
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="#contact" id="contact_button_nav">Let's work together</a>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="morph-container">
+        <svg class="morph-shape" viewBox="0 0 400 400">
+            <defs>
+                <linearGradient id="morphGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#b0b0b0;stop-opacity:0.1" />
+                    <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:0.2" />
+                </linearGradient>
+            </defs>
+            <path id="morphPath" d="M200,50 Q350,200 200,350 Q50,200 200,50" fill="url(#morphGrad)" stroke="#d1d5db" stroke-width="1" opacity="0.6"/>
+        </svg>
+    </div>
+<!-- hero section -->
+    <section id="hero">
+        <div class="hero-slideshow">
+            <div class="slide" style="background-image: url('./images/heroBackground.png');"></div>
+            <div class="slide" style="background-image: url('./images/heroBackground1.png');"></div>
+            <div class="slide" style="background-image: url('./images/heroBackground2.png');"></div>
+            <div class="overlay"></div>
+        </div>
+
+        <div id="hero_content">
+            <div class="typewriter">
+                <p>Hello,</p>
+                <p>I'm Mishel</p>
+                <h2 style="font-weight: 300;">- This is my Portfolio <br> Discover my work and projects</h2>
+            </div>
+            <div id="proj_button">
+                <a href="#projects" class="hero_button"><span>My Projects</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text floating-animate">
+                    <p>Hello, I'm a passionate developer living in Nepal. I believe in creating digital experiences that are clean, intentional, and meaningful.</p>
+                    <p>My approach combines simplicity with functionality, inspired by modern <span class="highlight">Minimalism</span> — finding beauty in whitespace and precision.</p>
+                    <p>With expertise in modern web technologies and a keen eye for Design.</p>
+                </div>
+                <!-- decoration_circle -->
+                <div class="about-decoration">
+                    <svg viewBox="0 0 300 300" class="deco-svg">
+                        <circle cx="150" cy="150" r="80" fill="none" stroke="#9ca3af" stroke-width="2" class="deco-circle"/>
+                        <circle cx="150" cy="150" r="110" fill="none" stroke="#e5e7eb" stroke-width="1" class="deco-circle-large"/>
+                        <path d="M150,50 Q250,150 150,250 Q50,150 150,50" fill="none" stroke="#d1d5db" stroke-width="1" class="deco-leaf"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- skills and languages section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Languages</h2>
+            <div class="skills-grid">
+                <div class="skill-card scroll-hidden">
+                    <div class="skill-icon">◇</div>
+                    <h3>Frontend</h3>
+                    <p>HTML & CSS</p>
+                    <p>JavaScript</p>
+                    <p>React</p>
+                </div>
+                <div class="skill-card scroll-hidden">
+                    <div class="skill-icon">◈</div>
+                    <h3>Backend</h3>
+                    <p>Python</p>
+                    <p>Django</p>
+                </div>
+                <div class="skill-card scroll-hidden">
+                    <div class="skill-icon">◊</div>
+                    <h3>Tools</h3>
+                    <p>Git & GitHub</p>
+                    <p>VS Code</p>
+                    <p>Figma</p>
+                </div>
+                <div class="skill-card scroll-hidden">
+                    <div class="skill-icon">◆</div>
+                    <h3>Design</h3>
+                    <p>UI/UX</p>
+                    <p>Minimalism</p>
+                    <p>Typography</p>
+                    <p>Animation</p>
+                    <p>immersive</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- my projects section  -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card scroll-hidden">
+                    <div class="project-image"><img src="./images/puranHandicrafts.png" alt=""></div>
+                    <div class="project-info">
+                        <h3>Handicraft Website</h3>
+                        <p>An e-commerce handicraft website built with HTML, CSS, and JavaScript (In Development).</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="https://github.com/MIShelrAi/A-Handicraft-website" class="project-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-hidden">
+                    <div class="project-image"><img src="./images/COMINGSOON.jpg" alt=""></div>
+                    <div class="project-info">
+                        <h3>Project Two</h3>
+                        <p>Full-stack application with Python Django backend and modern frontend.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+                <div class="project-card scroll-hidden">
+                    <div class="project-image"><img src="./images/COMINGSOON.jpg" alt=""></div>
+                    <div class="project-info">
+                        <h3>AidLink </h3>
+                        <p>AidLink is a lightweight web + mobile-friendly platform that lets people in a neighborhood post short requests (help needed, spare items, tools to borrow, small jobs) and volunteers/sellers reply instantly.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">Let's create something beautiful together</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <span class="form-line"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    <span class="form-line"></span>
+                </div>
+
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
+                    <span class="form-line"></span>
+                </div>
+
+                <button type="submit" class="submit-button">Send Message</button>
+                <p class="form-message" id="formMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Mishel. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-progress"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

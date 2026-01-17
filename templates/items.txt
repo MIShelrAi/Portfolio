@@ -1,0 +1,9 @@
+#7B7B7B primary
+#222222 secondary
+#F8F8F8 tertiary
+#FFFFFF white
+
+#456C73
+#c5d3b0
+#BEA587
+#ffffff
